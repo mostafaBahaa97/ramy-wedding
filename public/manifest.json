@@ -1,0 +1,16 @@
+{
+  "name": "رامي & أميرة — دعوة فرح",
+  "short_name": "رامي & أميرة",
+  "description": "دعوة فرح رامي وأميرة — بحضوركم تكتمل فرحتنا",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF6EB",
+  "theme_color": "#F8F3E6",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

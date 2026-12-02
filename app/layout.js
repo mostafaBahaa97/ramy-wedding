@@ -22,7 +22,7 @@ export const metadata = {
     images: ['/icon.svg'],
   },
 };
-export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#FBF6EB' };
+export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#F8F3E6' };
 
 export default function RootLayout({ children }) {
   return (

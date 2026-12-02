@@ -119,7 +119,7 @@ function GuestForm() {
       <label>اسمك<input value={name} onChange={e => setName(e.target.value)} maxLength={60} placeholder="اكتب اسمك" /></label>
       <label>تهنئتك للعريس والعروسة<textarea value={msg} onChange={e => setMsg(e.target.value)} maxLength={1000} rows={5} placeholder="اكتب تهنئتك هنا…" /></label>
       {err && <p className="err">{err}</p>}
-      <button className="btn" onClick={send} disabled={state === 'sending'}>{state === 'sending' ? 'جاري الإرسال…' : 'ارسال'}</button>
+      <button className="btn" onClick={send} disabled={state === 'sending'}>{state === 'sending' ? 'جاري حفظ تهنئتك…' : 'ارسال'}</button>
     </div>
   );
 }

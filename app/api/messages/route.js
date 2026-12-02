@@ -1,4 +1,5 @@
 export const dynamic = 'force-dynamic';
+export const preferredRegion = 'fra1';
 const URL_ = process.env.APPS_SCRIPT_URL;
 const SECRET = process.env.SCRIPT_SECRET || 'ramy-amira';
 const VIEW_PASSWORD = process.env.VIEW_PASSWORD || 'ramy2026';
